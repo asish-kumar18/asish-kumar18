@@ -1,16 +1,40 @@
-## Hi there 👋
+Hi 👋, I'm Asish Kumar Maharana
 
-<!--
-**asish-kumar18/asish-kumar18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student | 3rd Year (6th Semester)
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🙋‍♂️ About Me
+
+- Currently pursuing B.Tech in Computer Science.
+- Learning Python programming.
+- Interested in Software Development.
+- Improving my problem-solving skills.
+- Exploring new technologies.
+
+🛠️ Technical Skills
+
+- Python (Learning)
+- HTML & CSS (Learning)
+- SQL (Learning)
+- Git & GitHub
+
+🎯 Career Goals
+
+- Become a Software Developer.
+- Build real-world projects.
+- Improve Data Structures & Algorithms.
+- Prepare for technical interviews.
+
+📚 Currently Learning
+
+- Python Programming
+- Data Structures & Algorithms
+- Database Management
+
+📫 Connect With Me
+
+- GitHub: https://github.com/asish-kumar18
+- LinkedIn: Add your LinkedIn URL here
+
+⭐ Thanks for visiting my profile!
